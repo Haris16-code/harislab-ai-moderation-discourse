@@ -1,0 +1,55 @@
+plugins:
+  harislab_moderation_enabled:
+    default: false
+    client: true
+  harislab_api_key:
+    default: ""
+    secret: true
+  harislab_moderation_mode:
+    type: enum
+    default: "hold_and_flag"
+    enum: "HarisLabModeration::ModerationModeSetting"
+  harislab_blocked_user_message:
+    default: "Your content was blocked by automated moderation: {reason_output}."
+  harislab_moderate_edits:
+    default: true
+  harislab_moderate_images:
+    default: true
+  harislab_translate_non_english:
+    default: true
+  harislab_flag_sexual:
+    default: true
+  harislab_flag_violence:
+    default: true
+  harislab_flag_harassment:
+    default: true
+  harislab_flag_self_harm:
+    default: true
+  harislab_flag_weapons_drugs:
+    default: true
+  harislab_flag_threat_illegal:
+    default: true
+  harislab_bypass_staff:
+    default: true
+  harislab_bypass_trust_level:
+    type: enum
+    default: "3"
+    choices:
+      - "0"
+      - "1"
+      - "2"
+      - "3"
+      - "4"
+      - "never"
+  harislab_exempt_categories:
+    type: category_list
+    default: ""
+  harislab_exempt_groups:
+    type: group_list
+    default: ""
+  harislab_request_timeout_seconds:
+    default: 10
+    min: 2
+    max: 60
+  harislab_fail_open:
+    default: true

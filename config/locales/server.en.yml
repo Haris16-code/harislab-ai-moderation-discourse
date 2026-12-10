@@ -1,0 +1,47 @@
+en:
+  site_settings:
+    harislab_moderation_enabled: "Enable HarisLab AI Moderation for real-time post, comment, edit, and image moderation."
+    harislab_api_key: "HarisLab Connect API key (from connect.harislab.tech)."
+    harislab_moderation_mode: "How flagged content is handled: Hold And Flag (Recommended: hides the post immediately, sends it to the Review Queue, and notifies the author), Block Immediately (stops unsafe posts, edits, and image uploads before saving), or Flag Only (publishes the post normally, flags it in /review, and notifies the author)."
+    harislab_blocked_user_message: "Message shown to the user when content is blocked or held. Supports {reason_output}."
+    harislab_moderate_edits: "Re-moderate posts and comments whenever they are edited."
+    harislab_moderate_images: "Scan uploaded images (JPEG/PNG/WEBP, up to 15 MB) via HarisLab Connect /moderate/upload."
+    harislab_translate_non_english: "Request English translation for non-English text/captions so moderators can review them in /review."
+    harislab_flag_sexual: "Flag content matching 'sexual' (UNSAFE | NSFW)."
+    harislab_flag_violence: "Flag content matching 'violence' (UNSAFE | VIOLENCE_GORE)."
+    harislab_flag_harassment: "Flag content matching 'harassment' (UNSAFE | HATE_HARASSMENT)."
+    harislab_flag_self_harm: "Flag content matching 'self-harm' (UNSAFE | SELF_HARM)."
+    harislab_flag_weapons_drugs: "Flag content matching 'weapons_drugs' (UNSAFE | WEAPONS_DRUGS)."
+    harislab_flag_threat_illegal: "Flag content matching 'threat_illegal' (UNSAFE | THREAT_ILLEGAL)."
+    harislab_bypass_staff: "Skip AI moderation for admins and moderators."
+    harislab_bypass_trust_level: "Skip AI moderation for users at or above this trust level (choose 'never' to moderate everyone)."
+    harislab_exempt_categories: "Categories exempt from AI moderation."
+    harislab_exempt_groups: "Groups exempt from AI moderation."
+    harislab_request_timeout_seconds: "HTTP request timeout in seconds for HarisLab API calls."
+    harislab_fail_open: "Allow content through (and retry asynchronously) if the HarisLab API is unreachable or rate-limited."
+  harislab_moderation:
+    api_key_missing: "HarisLab API key is not configured."
+    flag_reason: "Flagged by HarisLab AI Moderation: %{reason}"
+    held_pm_title: "Your post was held for moderation review"
+    held_pm_body: |
+      Hello @%{username},
+
+      %{message}
+
+      A moderator will review your content shortly.
+    reviewables:
+      description: "HarisLab AI Moderation flagged this content: %{reason}"
+      actions:
+        approve_and_restore:
+          title: "Approve & Restore Post"
+          description: "Approve the content and restore it if hidden."
+        reject_and_delete:
+          title: "Confirm & Delete Post"
+          description: "Confirm the AI flag and delete the post."
+          confirm: "Are you sure you want to confirm this flag and delete the post?"
+        silence_user:
+          title: "Delete Post & Silence User"
+          description: "Delete the post and silence the author."
+        ignore_flag:
+          title: "Dismiss Flag"
+          description: "Dismiss this flag without changing the post."

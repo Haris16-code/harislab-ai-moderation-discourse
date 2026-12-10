@@ -1,0 +1,295 @@
+.harislab-moderation-admin {
+  max-width: 920px;
+
+  .harislab-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+
+    h2 {
+      margin-bottom: 0.25rem;
+    }
+
+    .harislab-subtitle {
+      color: var(--primary-medium);
+      margin: 0;
+    }
+
+    .harislab-header-actions {
+      display: flex;
+      gap: 0.5rem;
+    }
+  }
+
+  .harislab-tabs {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+    flex-wrap: wrap;
+  }
+
+  .harislab-card {
+    background: var(--secondary);
+    border: 1px solid var(--primary-low);
+    border-radius: 6px;
+    padding: 1.25rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .harislab-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+
+    h3 {
+      margin: 0;
+    }
+  }
+
+  .harislab-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .harislab-stat {
+    background: var(--primary-very-low);
+    border-radius: 4px;
+    padding: 0.75rem 1rem;
+    display: flex;
+    flex-direction: column;
+
+    .harislab-stat-label {
+      font-size: var(--font-down-1);
+      color: var(--primary-medium);
+    }
+
+    .harislab-stat-value {
+      font-size: var(--font-up-2);
+      font-weight: bold;
+      color: var(--primary);
+    }
+  }
+
+  .harislab-meta-row,
+  .harislab-limits-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-size: var(--font-down-1);
+    color: var(--primary-high);
+    margin-bottom: 1rem;
+  }
+
+  .harislab-features,
+  .harislab-limits-section,
+  .harislab-guide-section {
+    margin-top: 1rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--primary-low);
+
+    h4 {
+      margin: 0 0 0.5rem 0;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 0.5rem 1.25rem;
+    }
+  }
+
+  .harislab-test-input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 0.75rem;
+  }
+
+  .harislab-test-result {
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 4px;
+    border-left: 4px solid var(--primary-medium);
+    background: var(--primary-very-low);
+
+    &.is-flagged {
+      border-left-color: var(--danger);
+    }
+
+    &.is-safe {
+      border-left-color: var(--success);
+    }
+
+    .harislab-badge {
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+  }
+
+  .harislab-announcement-banner {
+    margin-bottom: 1.25rem;
+
+    .harislab-announcement-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .harislab-announcement-cta {
+      margin-top: 0.5rem;
+    }
+  }
+
+  .harislab-help-list,
+  .harislab-faq-list {
+    margin-top: 1rem;
+  }
+
+  .harislab-help-item {
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--primary-low);
+    border-radius: 4px;
+    margin-bottom: 0.75rem;
+    background: var(--primary-very-low);
+
+    h5 {
+      margin: 0 0 0.35rem 0;
+    }
+
+    .harislab-help-summary {
+      color: var(--primary-medium);
+      margin-bottom: 0.5rem;
+    }
+  }
+
+  .harislab-faq-item {
+    border: 1px solid var(--primary-low);
+    border-radius: 4px;
+    padding: 0.65rem 0.9rem;
+    margin-bottom: 0.6rem;
+    background: var(--primary-very-low);
+
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .harislab-faq-category {
+      font-size: var(--font-down-2);
+      padding: 0.1rem 0.45rem;
+      border-radius: 3px;
+      background: var(--primary-low);
+      color: var(--primary-high);
+    }
+
+    .harislab-faq-answer {
+      margin-top: 0.6rem;
+      padding-top: 0.5rem;
+      border-top: 1px solid var(--primary-low);
+    }
+  }
+
+  .harislab-safety-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 0.5rem;
+    font-size: var(--font-down-1);
+
+    th,
+    td {
+      text-align: left;
+      padding: 0.5rem 0.65rem;
+      border-bottom: 1px solid var(--primary-low);
+    }
+
+    th {
+      font-weight: 600;
+      color: var(--primary-high);
+      background: var(--primary-very-low);
+    }
+  }
+
+  .harislab-legal-footer {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    font-size: var(--font-down-1);
+    color: var(--primary-medium);
+    margin-top: 0.5rem;
+  }
+}
+
+.reviewable-harislab-moderation-details {
+  padding: 0.75rem 1rem;
+
+  .harislab-review-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .harislab-review-post-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  .harislab-review-badge {
+    display: inline-block;
+    padding: 0.15rem 0.5rem;
+    border-radius: 3px;
+    background: var(--danger-low);
+    color: var(--danger);
+    font-weight: bold;
+    font-size: var(--font-down-1);
+  }
+
+  .harislab-review-type-badge {
+    display: inline-block;
+    padding: 0.15rem 0.5rem;
+    border-radius: 3px;
+    background: var(--primary-low);
+    color: var(--primary);
+    font-weight: 600;
+    font-size: var(--font-down-1);
+  }
+
+  .harislab-review-trigger {
+    color: var(--primary-medium);
+    font-size: var(--font-down-1);
+  }
+
+  .harislab-review-content-box {
+    margin-top: 0.5rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--primary-low);
+    border-radius: 4px;
+    background: var(--primary-very-low);
+  }
+
+  .harislab-review-content-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: var(--font-down-1);
+    font-weight: 600;
+    color: var(--primary-medium);
+    margin-bottom: 0.35rem;
+  }
+
+  .harislab-review-read-more {
+    margin-top: 0.35rem;
+  }
+}
