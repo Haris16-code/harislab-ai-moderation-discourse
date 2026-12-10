@@ -38,7 +38,7 @@ after_initialize do
 
   unless defined?(::HarisLabModeration::LabelFormatterPatch)
     module ::HarisLabModeration::LabelFormatterPatch
-      def humanized_name(setting)
+      def humanized_name(setting, *args, **kwargs)
         return super unless setting.to_s.start_with?("harislab_")
 
         setting
